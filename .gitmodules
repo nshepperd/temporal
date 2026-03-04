@@ -1,0 +1,4 @@
+[submodule "memray"]
+	path = memray
+	url = https://github.com/bloomberg/memray.git
+	branch = main
